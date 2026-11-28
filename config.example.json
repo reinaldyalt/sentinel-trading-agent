@@ -1,0 +1,1 @@
+{"capital_usd":100.0,"fast_window":5,"fee_pct":0.0009,"kill_switch":false,"max_daily_loss_usd":5.0,"max_open_positions":3,"max_position_usd":20.0,"min_confidence":0.55,"slippage_pct":0.0005,"slow_window":20,"stop_loss_pct":0.03,"symbols":["ETH","BTC"],"take_profit_pct":0.06}
